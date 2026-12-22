@@ -12,11 +12,11 @@
       },
       "dict": {
         "en": {
-          "version": "20261202-ed0d1d84",
-          "file": "dict-en-20261202-ed0d1d84.zip",
-          "size": 18429025,
+          "version": "20261222-bb2b0c06",
+          "file": "dict-en-20261222-bb2b0c06.zip",
+          "size": 18377767,
           "bytes": 55394304,
-          "sha256": "58634973cc3f6880955e7aaefeb811fcf0acfe1d8fb322ca131bd9bb70ac842e"
+          "sha256": "de7e65d5ed610f571c87aa03d32e2c434ccb9082e99648fa73d1f0c856196215"
         },
         "ja": {
           "version": "20261202-b8ca8225",
