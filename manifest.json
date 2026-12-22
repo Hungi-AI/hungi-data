@@ -1,0 +1,38 @@
+{
+  "v": 1,
+  "app": {},
+  "data": {
+    "1": {
+      "content": {
+        "version": "20261222-0916",
+        "file": "content-20261222-0916.bin",
+        "size": 15788688,
+        "bytes": 56541184,
+        "sha256": "709481a715366e30a9717138ae7242332f5dff72ab2da73bb29b06e59cef4911"
+      },
+      "dict": {
+        "en": {
+          "version": "20261202-ed0d1d84",
+          "file": "dict-en-20261202-ed0d1d84.zip",
+          "size": 18429025,
+          "bytes": 55394304,
+          "sha256": "58634973cc3f6880955e7aaefeb811fcf0acfe1d8fb322ca131bd9bb70ac842e"
+        },
+        "ja": {
+          "version": "20261202-b8ca8225",
+          "file": "dict-ja-20261202-b8ca8225.zip",
+          "size": 28762545,
+          "bytes": 95653888,
+          "sha256": "a8d3986242699a77c1b1e4852321db69888d4c89747fa05c9dc46b540afa8c3c"
+        },
+        "zh": {
+          "version": "20261202-e2f1eda1",
+          "file": "dict-zh-20261202-e2f1eda1.zip",
+          "size": 21427269,
+          "bytes": 57942016,
+          "sha256": "62492b4189b908ac9e3286ee347805c9c255797a5bffaa62b3051bfb3c4c0a4f"
+        }
+      }
+    }
+  }
+}
